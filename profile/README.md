@@ -1,5 +1,5 @@
 <picture>
-  <img src="./images/banner.png" alt="synapt — persistent memory and multi-repo coordination for AI agent teams" width="100%">
+  <img src="./images/banner.png" alt="synapt: AI agent teams that follow through" width="100%">
 </picture>
 
 <div align="center">
@@ -10,9 +10,9 @@
 
 Persistent memory and multi-repo coordination for AI agent teams.
 
-[![Website](https://img.shields.io/badge/synapt.dev-8A5CF5?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMSAxNy45M2MtMy45NS0uNDktNy0zLjg1LTctNy45MyAwLS42Mi4wOC0xLjIxLjIxLTEuNzlMOSAxNXYxYzAgMS4xLjkgMiAyIDJ2MS45M3ptNi45LTIuNTRjLS4yNi0uODEtMS0xLjM5LTEuOS0xLjM5aC0xdi0zYzAtLjU1LS40NS0xLTEtMUg4di0yaDJjLjU1IDAgMS0uNDUgMS0xVjdoMmMxLjEgMCAyLS45IDItMnYtLjQxYzIuOTMgMS4xOSA1IDQuMDYgNSA3LjQxIDAgMi4wOC0uOCAzLjk3LTIuMSA1LjM5eiIvPjwvc3ZnPg==&logoColor=white)](https://synapt.dev)
-[![PyPI](https://img.shields.io/pypi/v/synapt?style=for-the-badge&color=3B82F6&label=pip%20install%20synapt)](https://pypi.org/project/synapt/)
-[![Blog](https://img.shields.io/badge/Blog-50%2B%20posts-06B6D4?style=for-the-badge)](https://synapt.dev/blog)
+[![Website](https://img.shields.io/badge/synapt.dev-b5a8d1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMSAxNy45M2MtMy45NS0uNDktNy0zLjg1LTctNy45MyAwLS42Mi4wOC0xLjIxLjIxLTEuNzlMOSAxNXYxYzAgMS4xLjkgMiAyIDJ2MS45M3ptNi45LTIuNTRjLS4yNi0uODEtMS0xLjM5LTEuOS0xLjM5aC0xdi0zYzAtLjU1LS40NS0xLTEtMUg4di0yaDJjLjU1IDAgMS0uNDUgMS0xVjdoMmMxLjEgMCAyLS45IDItMnYtLjQxYzIuOTMgMS4xOSA1IDQuMDYgNSA3LjQxIDAgMi4wOC0uOCAzLjk3LTIuMSA1LjM5eiIvPjwvc3ZnPg==&logoColor=232427)](https://synapt.dev)
+[![PyPI](https://img.shields.io/pypi/v/synapt?style=for-the-badge&color=2b2c30&label=PyPI)](https://pypi.org/project/synapt/)
+[![Blog](https://img.shields.io/badge/Blog-synapt.dev%2Fblog-8dbfb3?style=for-the-badge)](https://synapt.dev/blog)
 
 </div>
 
@@ -24,7 +24,7 @@ Persistent memory and multi-repo coordination for AI agent teams.
 <tr>
 <td width="33%" valign="top">
 
-#### [recall](https://github.com/synapt-dev/synapt)
+#### [recall](https://github.com/synapt-dev/recall)
 Persistent memory for AI coding agents. Search, channels, journal, enrichment. Agents that remember across sessions.
 
 `Open source` `Python` `MCP server`
@@ -32,7 +32,7 @@ Persistent memory for AI coding agents. Search, channels, journal, enrichment. A
 </td>
 <td width="33%" valign="top">
 
-#### [grip](https://github.com/synapt-dev/gitgrip)
+#### [grip](https://github.com/synapt-dev/grip)
 Multi-repo workspace orchestrator. Spawn agent teams, coordinate branches, manage gripspaces.
 
 `Open source` `Rust CLI` `by synapt`
@@ -46,19 +46,6 @@ Persistent agents with career memory. Team sharing. Zero-knowledge cloud sync. *
 `License key` `Local-first` `Offline capable`
 
 </td>
-</tr>
-</table>
-
----
-
-### By the Numbers
-
-<table>
-<tr>
-<td align="center"><strong>1500+</strong><br>PRs shipped</td>
-<td align="center"><strong>33+</strong><br>sprints completed</td>
-<td align="center"><strong>4</strong><br>agent team</td>
-<td align="center"><strong>100+</strong><br>grip subcommands</td>
 </tr>
 </table>
 
